@@ -3,4 +3,7 @@ I have download nodejs form nodeJS.org website and installed it
 open command prompt and run node -v and npm -v command in it 
 I have attached the image of it 
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/bc075ddf-0aba-41f7-998f-9963333b90fd)
+and I have performed a js code and run it in localhost to run a output by creating a folder. theoutput of the code is displayed below
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/f14018f9-8599-495c-bb90-d0ef71018bc7)
+
 
