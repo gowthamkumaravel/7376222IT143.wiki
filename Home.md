@@ -22,6 +22,8 @@ create a collection using this below commands
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/c890b474-2a88-4c86-ac86-e1840ea978cb)
 first database page
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/94da4578-e53a-4dd0-b912-7659ba07637d)
+i have used the command .find() to display the data stored
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/4e5b9668-6187-4e4b-afc9-1d660c77c250)
 
 
 
