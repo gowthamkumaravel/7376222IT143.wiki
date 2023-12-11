@@ -8,6 +8,7 @@ and I have performed a js code and run it in localhost to run a output by creati
 angular creating a file in it
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/4a6c0cb0-fc5e-4467-9c3b-16d296874642)
 express js by installing npm. used many commands like npm install -g @angular/cli and used many commands such as ng version, ng new (file name),and some basic commands
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/269da03d-834c-4e50-b52a-af38fd63e858)
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/1922099f-2c4f-4525-844e-0890bee465a1)
 express js with many page by using this code
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/0f4ebdfd-2dd3-4b52-ac23-b3abc3abc186)
