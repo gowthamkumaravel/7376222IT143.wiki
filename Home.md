@@ -36,7 +36,13 @@ the config page for connecting server to the database and the create the directo
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/c4b7bbd5-6473-4889-b607-9a2b6a007477)
 the terminal will display after the execution of the code ( connected to the database) is
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/a39dcee3-56bb-4ee4-a5c0-0702232c3b79)
-
+and the output of the code is
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/5a3240cd-b2e0-42ee-a26c-ba8da8b83c30)
+the code was sucessfully executed in the postman
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/75d58593-6bea-4b4c-b8f6-11521010c915)
+to insert data using postman
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/de809969-88b5-4960-a176-a277d3b99974)
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/0a44ebfa-1303-41df-97c3-759891421f6a)
 
 
 
