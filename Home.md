@@ -24,6 +24,15 @@ first database page
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/94da4578-e53a-4dd0-b912-7659ba07637d)
 i have used the command .find() to display the data stored
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/4e5b9668-6187-4e4b-afc9-1d660c77c250)
+creating a pakage name as nodejs-express-mongodb and install package.json
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/3efcaee4-e968-4488-a6a7-0cf67f480104)
+installing the express and mongoose and other in it and I have update the image of it
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/74501d56-c148-4a26-953a-29041144f22c)
+installed mongoose and corrs and express and runthe package name as package.json
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/dd945a81-9432-4039-8e9e-5050562b5fa2)
+and its output is
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/e0f71afc-d81d-4c9d-a463-a24206ad2611)
+
 
 
 
