@@ -32,6 +32,11 @@ installed mongoose and corrs and express and runthe package name as package.json
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/dd945a81-9432-4039-8e9e-5050562b5fa2)
 and its output is
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/e0f71afc-d81d-4c9d-a463-a24206ad2611)
+the config page for connecting server to the database and the create the directories as follows and the fill the necessary code in it
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/c4b7bbd5-6473-4889-b607-9a2b6a007477)
+the terminal will display after the execution of the code ( connected to the database) is
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/a39dcee3-56bb-4ee4-a5c0-0702232c3b79)
+
 
 
 
