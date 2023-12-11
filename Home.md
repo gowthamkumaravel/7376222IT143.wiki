@@ -16,6 +16,12 @@ and the screenshot of this code's output is
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/c7ab7502-b877-4977-9aa9-62b9e9291c8f)
 viewed git
 ![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/510a4def-10d9-47e9-bbed-3ea1d8e92ab8)
+mongodb 
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/72d8e98b-b01b-4f89-b654-38d87d582b6a)
+create a collection using this below commands
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/c890b474-2a88-4c86-ac86-e1840ea978cb)
+first database page
+![image](https://github.com/gowthamkumaravel/7376222IT143/assets/152245758/94da4578-e53a-4dd0-b912-7659ba07637d)
 
 
 
